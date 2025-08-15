@@ -1,0 +1,246 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+:root {
+	--black: #2d2d2d;
+	--white: #fff;
+	--green: #009379;
+	--red: #ff6250;
+	--pink: #f3afa8;
+	--grey: #f3f3f3;
+	--yellow: #f7d684;
+  --font-family: "Epilogue", sans-serif;
+  --second-family: "Mulish", sans-serif;
+  --third-family: "Caveat", sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: var(--font-family);
+}
+.container{
+    width: 1280px;
+    margin: auto;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+a{
+    text-decoration: none;
+}
+ul,ol{
+    list-style: none;
+}
+.btn{
+    background-color: var(--black);
+    padding: 24px 64px;
+    display: inline-block;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 150%;
+    text-align: center;
+    color: var(--white);
+}
+.heading{
+font-weight: 600;
+font-size: 32px;
+line-height: 131%;
+text-align: center;
+color: var(--black);
+}
+/* Navbar Starts */
+nav{
+    padding: 24px 0;
+}
+nav .row{
+    justify-content: space-between;
+}
+nav .logo a{
+font-weight: 600;
+font-size: 20px;
+line-height: 150%;
+color: var(--black);
+}
+nav .menu a{
+font-weight: 400;
+font-size: 17px;
+line-height: 159%;
+color: var(--black);
+ padding: 0 12px;
+}
+/* Navbar Ends */
+/* Banner Starts */
+#banner{
+    padding: 65px 0 42px 0;
+}
+#banner .banner_cnt{
+    width: 60%;
+}
+#banner .banner_img{
+    width: 40%;
+}
+#banner h5{
+font-weight: 600;
+font-size: 20px;
+line-height: 150%;
+color: var(--black);
+}
+#banner h2{
+font-weight: 600;
+font-size: 68px;
+color: var(--black);
+padding: 24px 0;
+}
+#banner p{
+font-weight: 400;
+font-size: 17px;
+line-height: 159%;
+color: var(--black);
+margin-bottom: 48px;
+}
+/* Banner Ends */
+
+/* Customer Starts */
+#customer .row{
+    justify-content: space-between;
+    align-items: center;
+}
+/* Customer Ends */
+
+/* Design Starts */
+
+#design{
+    padding: 106px 0 ;
+}
+#design .product_design, #design .visual_design, #design .art_design{
+    width: 33%;
+}
+#design h5{
+font-weight: 600;
+font-size: 27px;
+line-height: 156%;
+text-align: center;
+color: var(--black);
+padding: 42px 0 12px 0;
+}
+#design p{
+font-weight: 400;
+font-size: 17px;
+line-height: 159%;
+text-align: center;
+color: var(--black);
+}
+#design img{
+    display: block;
+    margin: auto;
+}
+/* Design Ends */
+/* Project Starts */
+.projects .project_title{
+    width: 33%;
+}
+#project .heading{
+    padding-bottom: 42px;
+}
+#project h6{
+font-weight: 600;
+font-size: 20px;
+line-height: 150%;
+color: var(--black);
+padding: 24px 0 8px;
+}
+#project p{
+font-weight: 400;
+font-size: 17px;
+line-height: 159%;
+color: var(--black);
+}
+/* Project Ends */
+/* Testimonial Starts */
+#testimonial{
+    padding: 42px 0;
+}
+/* Testimonial Ends */
+#testimonial .row{
+    justify-content: center;
+}
+.testimonials .testimonial_title{
+    width: 33%;
+    max-width: 394px;
+}
+.testimonial_title {
+background-color: var(--grey);
+padding: 42px;
+margin: 6px;
+}
+.testimonial_title h5{
+font-weight: 600;
+font-size: 20px;
+line-height: 150%;
+color: var(--black);
+padding-bottom: 68px;
+}
+.testimonial_title h4{
+font-weight: 600;
+font-size: 20px;
+line-height: 150%;
+color: var(--black);
+}
+.testimonial_title p{
+font-weight: 400;
+font-size: 17px;
+line-height: 159%;
+color: var(--black);
+}
+.testimonial_title .stars{
+    width: 80px;
+}
+.testimonial_title .row{
+    align-items: center;
+}
+.testimonial_title .contents{
+    padding: 0 0 0 16px;
+}
+
+#footer .row{
+    align-items: center;
+}
+
+#footer .foot{
+    text-align: left;
+}
+#footer .icons{
+    width: 50%;
+}
+#footer .forms{
+    width: 50%;
+}
+#footer a{
+    padding: 4.5px;
+}
+#footer p{
+    padding: 24px 0 42px;
+font-weight: 400;
+font-size: 17px;
+line-height: 159%;
+color: var(--black);
+}
+.forms input{
+    background-color: var(--grey);
+    padding: 16px 24px;
+}
+.forms{
+    text-align: right;
+}
+.forms .name{
+    padding-bottom: 12px;
+}
+.forms .email{
+    padding-bottom: 24px;
+}
+#footer .foot_btn{
+    padding-top: 24px;
+}
